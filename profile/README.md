@@ -31,15 +31,10 @@
 
 ## 기억하는 방식
 
-```mermaid
-flowchart LR
-  A["단체 대화"] --> B["추출<br/>LLM"]
-  B --> C["검증<br/>원문 근거·주체"]
-  C --> D[("저장<br/>정정 이력 유지")]
-  D --> E["선택<br/>참여자·범위·기간"]
-  R["계획 요청"] --> E
-  E --> F["계획 생성<br/>LLM"]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Agents-KHU/.github/main/profile/assets/flow-dark.png">
+  <img src="https://raw.githubusercontent.com/Agents-KHU/.github/main/profile/assets/flow-light.png" alt="단체 대화에서 LLM이 기억을 추출하고, 규칙으로 원문 근거와 주체를 검증해 저장한 뒤, 계획 요청이 오면 참여자, 범위, 기간 규칙으로 기억을 선택해 LLM이 계획을 생성하는 흐름." width="100%">
+</picture>
 
 LLM은 대화에서 기억을 뽑을 때와 계획을 만들 때만 씁니다. 어떤 기억을 저장하고 고를지는 정해진 규칙이 결정하므로, 저장된 기억이 같으면 같은 요청에 늘 같은 기억이 쓰입니다. 생성기는 장소를 제안하거나, 확인 질문을 하거나, 맞는 후보가 없다고 답합니다.
 
